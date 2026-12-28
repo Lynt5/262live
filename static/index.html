@@ -75,14 +75,20 @@ figcaption{padding-top:9px;font-size:17px}
 .cat{padding-top:34px}
 .cat h3{margin-bottom:8px}
 .list{columns:2;column-gap:max(6vw,30px)}
-.posters{display:flex;gap:16px;overflow-x:auto;margin:14px calc(50% - 50vw) 26px;padding:0 max(4vw,18px,calc((100vw - 1320px)/2 + 18px)) 14px;scrollbar-color:var(--amber) transparent}
-.posters div{flex:none;width:min(292px,68vw)}
+.posters{display:flex;gap:16px;overflow-x:auto;margin:14px calc(50% - 50vw) 26px;padding:0 calc(max(0px,(100vw - 1320px)/2) + max(4vw,18px)) 14px;scrollbar-color:var(--amber) transparent}
+.posters figure{flex:none;width:min(306px,76vw);position:relative}
+.posters figure::after{content:"";position:absolute;inset:0;background:linear-gradient(62deg,#0e0b08f2 6%,#0e0b08b0 27%,#0e0b0800 50%)}
+.posters figcaption{position:absolute;z-index:1;left:16px;bottom:16px;width:40%;padding:0;font-size:15.5px;line-height:1.36}
+.posters b,.posters i{display:block;font-style:normal}
+.posters b{font-size:23px;font-weight:600;line-height:1.1}
+.posters i{font-size:19px;font-weight:600;color:var(--amber);padding:3px 0 9px}
+.posters span{display:block}
+.posters .cins{padding-bottom:9px;font-weight:600}
 .posters img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--bark)}
 .posters .noimg{display:none}
 .row{display:flex;gap:14px;align-items:baseline;justify-content:space-between}
 .row span:last-child{font-weight:600;font-variant-numeric:tabular-nums}
 .row small{font-size:17px;opacity:.8;padding-left:8px}
-.posters .row{padding-top:7px;font-weight:600}
 .list .row{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line)}
 .fine{margin-top:44px;font-size:17px;max-width:60ch}
 
@@ -92,7 +98,11 @@ figcaption{padding-top:9px;font-size:17px}
 .visit .big{font-size:clamp(30px,3.5vw,50px);margin-top:22px}
 .visit .big a{text-decoration:none}
 .visit p.more{margin-top:20px;max-width:40ch}
-.visit iframe{border:0;width:100%;height:100%;min-height:360px;background:var(--bark)}
+.kroki{align-self:start;display:block;font-weight:600}
+.kroki svg{display:block;width:100%;height:auto;font-family:Cut,Impact,sans-serif}
+.kroki span{display:inline-block;margin-top:10px;text-decoration:underline}
+.kroki{text-decoration:none}
+@media (min-width:761px){.kroki{padding-right:120px}}
 .planks{height:clamp(110px,14vw,247px);background:var(--ink) url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDI0NyIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PHBhdGggZmlsbD0iIzViMzgxYyIgZD0iTTAgMS41TDYwMCAtMC4zTDEyMDAgMC44VjI3LjNMNTAwIDI3LjZMMCAyNy4wWiIvPjxwYXRoIGZpbGw9IiMyYTE3MGEiIGZpbGwtb3BhY2l0eT0iLjUiIGQ9Ik0xNDkgMTAuNWwxMDEgLTEuN3YxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTI3MyAxOC41bDIxOSAtMS4ydjEuNnoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNNjc3IDguNGwyMTQgLTAuMnYxLjZ6Ii8+PHBhdGggZmlsbD0iIzViMzgxYyIgZD0iTTAgMzQuNUw2MDAgMzMuMkwxMjAwIDM0LjFWNjQuOEw1MDAgNjUuNkwwIDY1LjBaIi8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTExMSA0OS43bDk1IDAuOHYxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTU1MiA0OC4zbDE4NyAwLjl2MS42eiIvPjxwYXRoIGZpbGw9IiMyYTE3MGEiIGZpbGwtb3BhY2l0eT0iLjUiIGQ9Ik02OTggNDUuN2wxMDYgLTAuNXYxLjZ6Ii8+PHBhdGggZmlsbD0iIzRhMmMxNSIgZD0iTTAgNzIuNUw2MDAgNzAuMEwxMjAwIDcxLjVWMTA0LjBMNTAwIDEwMy42TDAgMTAzLjBaIi8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTM2NiA4My4ybDExMiAtMC4wdjEuNnoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNNjg1IDg4LjNsMTQzIDAuM3YxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTE2NSA4OS45bDIyOCAxLjh2MS42eiIvPjxwYXRoIGZpbGw9IiM1NTMzMTkiIGQ9Ik0wIDExMC41TDYwMCAxMDkuNUwxMjAwIDExMC4zVjE0MC41TDUwMCAxNDEuNkwwIDE0MS4wWiIvPjxwYXRoIGZpbGw9IiMyYTE3MGEiIGZpbGwtb3BhY2l0eT0iLjUiIGQ9Ik05MDAgMTI3LjRsMjM5IDEuNXYxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTMxMiAxMjcuMGwxOTkgLTEuNXYxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTgwMiAxMjcuOGwyMjYgMC44djEuNnoiLz48cGF0aCBmaWxsPSIjNWIzODFjIiBkPSJNMCAxNDguNUw2MDAgMTQ4LjJMMTIwMCAxNDguNlYxNzUuOEw1MDAgMTc3LjZMMCAxNzcuMFoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNNTM1IDE2NS4wbDE2OSAtMS40djEuNnoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNNTYxIDE1OS41bDI1OCAtMS43djEuNnoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNODk3IDE2My4xbDIyOSAtMS4xdjEuNnoiLz48cGF0aCBmaWxsPSIjNDMyNzBmIiBkPSJNMCAxODQuNUw2MDAgMTg0LjFMMTIwMCAxODQuNVYyMDguOUw1MDAgMjEwLjZMMCAyMTAuMFoiLz48cGF0aCBmaWxsPSIjMmExNzBhIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNMzcxIDE5My45bDk4IC0wLjN2MS42eiIvPjxwYXRoIGZpbGw9IiMyYTE3MGEiIGZpbGwtb3BhY2l0eT0iLjUiIGQ9Ik00MDUgMTk0LjlsMTk2IC0xLjN2MS42eiIvPjxwYXRoIGZpbGw9IiMyYTE3MGEiIGZpbGwtb3BhY2l0eT0iLjUiIGQ9Ik00MjUgMTkyLjVsMjU5IDEuNHYxLjZ6Ii8+PHBhdGggZmlsbD0iIzU1MzMxOSIgZD0iTTAgMjE3LjVMNjAwIDIxNS4yTDEyMDAgMjE2LjZWMjQxLjhMNTAwIDI0MS42TDAgMjQxLjBaIi8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTMyNyAyMjUuM2wxODcgLTAuNnYxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTE5NCAyMzAuM2wxNDkgLTEuNHYxLjZ6Ii8+PHBhdGggZmlsbD0iIzJhMTcwYSIgZmlsbC1vcGFjaXR5PSIuNSIgZD0iTTU5NyAyMjguOWwxOTYgLTEuN3YxLjZ6Ii8+PC9zdmc+) 0 0/1200px 100%}
 footer{background:var(--ink);padding-block:16px 26px;font-size:17px}
 
@@ -199,9 +209,10 @@ footer{background:var(--ink);padding-block:16px 26px;font-size:17px}
       <p class="big" id="adres"></p><p class="big" id="saat"></p><p class="big"><a id="tel"></a></p>
       <p class="more"><span id="live"></span> Kim çalıyor, <a id="insta" target="_blank" rel="noopener">Instagram'a bak</a>. <span id="rez"></span> Ara ya da <a id="wa" target="_blank" rel="noopener">WhatsApp'tan yaz</a>.</p>
       <p class="more" id="kural"></p>
+      <p class="more" id="ozel"></p>
       <p class="more"><a id="yol" target="_blank" rel="noopener">Yol tarifi</a></p>
     </div>
-    <iframe id="map" title="262 Live Pub haritası" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <a class="kroki" id="map" target="_blank" rel="noopener"><svg viewBox="0 0 560 600" role="img" aria-label="Kroki: 262 Live Pub, Cumhuriyet Caddesi ile Şahabettin Bilgisu Caddesi arasında, D-100 ve sahilin hemen üstünde"><path fill="#241b13" d="M0 0H560V600H0Z"/><path fill="#2f3a1c" d="M360 252L436 238L441 318L357 330Z"/><path fill="#2f3a1c" d="M0 498L180 501L560 492V545L300 551L0 547Z"/><path fill="#1b5f8f" d="M0 547L140 552L300 550L430 546L560 543V600H0Z"/><path fill="#4b3c2b" d="M-7.7 329.9L20.6 323.4L48.9 317.8L74.8 310.6L105.1 305.4L133.3 298.1L162.1 291.9L192.7 286.2L220.8 276.7L251.9 272.9L283.3 262.9L311.0 256.4L338.5 251.3L365.0 246.0L393.4 237.5L423.2 233.2L451.9 227.5L482.1 218.8L511.5 215.4L542.6 206.7L572.8 200.8L567.2 179.2L538.4 188.6L506.9 192.5L478.1 200.5L447.0 206.1L419.3 212.7L389.1 217.9L360.4 225.6L334.1 229.2L306.5 236.9L278.1 243.4L246.9 251.6L216.7 258.6L187.5 265.3L157.7 272.4L128.8 279.9L101.2 286.6L70.8 291.7L44.3 298.0L16.9 303.7L-11.7 307.3Z"/><path fill="#4b3c2b" d="M-8.4 254.5L21.8 252.3L51.3 246.2L79.7 242.0L112.7 237.1L143.3 226.2L174.1 212.0L202.2 198.9L233.1 184.9L266.1 172.8L300.4 158.7L333.3 144.3L365.5 131.6L400.5 116.7L433.5 101.6L460.3 90.6L487.8 79.2L515.5 69.2L545.9 56.8L572.1 45.5L567.9 34.5L540.7 43.9L510.7 56.6L482.6 65.8L454.8 78.0L428.7 90.7L395.0 103.8L360.4 119.7L329.0 133.6L294.8 145.5L261.8 162.1L228.4 173.1L197.0 187.2L168.2 199.2L138.1 214.0L109.7 225.3L77.9 229.4L49.1 233.3L19.7 238.0L-9.8 243.0Z"/><path fill="#4b3c2b" d="M70.1 378.4L103.5 376.6L135.0 377.3L168.9 376.2L200.6 373.2L233.9 368.5L265.5 365.4L297.3 360.9L331.6 358.3L360.5 356.7L389.4 357.0L419.2 358.8L451.3 358.9L481.5 356.1L511.5 352.9L541.6 348.3L570.8 345.5L569.2 330.5L539.8 334.0L509.5 338.0L480.0 342.3L450.6 344.4L419.6 345.7L389.8 342.9L360.2 344.3L330.9 344.1L295.9 346.5L263.5 350.1L232.3 355.3L199.1 358.7L167.9 361.3L134.7 363.3L103.3 363.3L69.6 363.7Z"/><path fill="#4b3c2b" d="M428.9 -9.2L430.8 23.6L431.9 56.1L434.0 88.3L434.8 121.0L431.3 156.2L429.1 194.0L428.4 230.2L430.8 261.2L434.8 289.7L437.3 320.8L440.4 350.3L443.5 383.7L446.1 415.5L457.9 414.5L455.1 382.7L452.5 349.3L450.2 319.6L446.4 288.5L444.2 260.0L441.9 229.7L441.2 194.4L444.8 157.3L447.6 121.4L445.9 87.7L443.4 55.7L444.5 23.1L442.3 -10.0Z"/><path fill="#4b3c2b" d="M114.6 232.9L123.8 204.5L135.2 177.7L145.0 149.9L154.7 122.2L158.9 88.1L165.0 55.7L170.0 24.3L175.8 -9.0L164.2 -11.0L158.0 22.4L153.9 53.9L148.5 86.5L143.9 119.9L135.6 146.6L124.6 173.7L114.6 201.1L104.5 229.5Z"/><path fill="#4b3c2b" d="M195.5 269.2L197.5 300.6L199.1 333.8L202.1 367.1L197.7 392.4L191.5 419.0L200.5 421.0L206.7 394.1L210.2 367.2L207.0 333.4L207.3 300.1L204.1 268.5Z"/><path fill="#4b3c2b" d="M331.6 240.3L331.9 276.1L329.1 312.3L325.9 351.3L329.7 384.2L333.1 415.5L342.9 414.5L339.7 383.2L337.0 351.2L338.5 313.0L342.1 276.6L342.6 240.3Z"/><path fill="#6d5434" d="M-8.3 447.8L21.7 444.2L50.8 440.8L80.7 437.7L110.8 440.0L142.2 434.8L170.5 434.4L201.5 434.6L227.4 433.5L255.6 435.3L285.1 436.7L313.8 435.2L342.7 436.0L370.2 438.5L399.2 435.8L427.0 437.3L455.3 441.5L484.0 440.9L512.7 443.8L539.6 446.0L569.0 446.7L571.0 413.3L542.4 410.5L514.4 407.1L485.2 410.4L458.2 405.0L428.8 405.0L399.8 404.3L370.6 401.7L343.6 402.9L314.6 402.1L285.3 399.3L256.8 401.5L228.4 398.4L200.8 398.9L169.7 399.8L139.5 401.5L108.1 403.8L79.9 407.7L49.1 406.4L18.2 407.2L-12.6 410.7Z"/><path fill="#4b3c2b" d="M-10.0 491.8L21.4 489.6L50.1 490.0L80.2 487.4L109.4 487.7L140.9 485.3L169.3 486.9L200.9 485.4L227.1 486.6L258.5 486.7L286.4 483.9L314.8 485.7L343.2 487.0L371.9 486.0L399.4 488.1L428.0 487.0L456.9 484.2L485.5 483.0L512.5 482.3L540.8 480.9L570.0 480.6L570.0 467.4L540.3 466.8L512.1 469.1L485.1 468.6L456.0 470.0L426.9 471.6L399.5 474.1L372.0 471.5L343.3 474.2L315.6 471.1L286.1 471.4L258.3 473.1L227.5 471.1L200.7 471.4L169.3 472.5L140.7 471.9L108.8 473.9L79.8 474.6L49.8 474.8L20.8 474.8L-11.1 477.6Z"/><text x="110" y="287" transform="rotate(-13 110 287)" fill="#efe3cb" font-size="21" text-anchor="middle">Cumhuriyet Cd.</text><text x="166" y="398" transform="rotate(0 166 398)" fill="#efe3cb" font-size="21" text-anchor="middle"></text><text x="396" y="374" transform="rotate(-2 396 374)" fill="#efe3cb" font-size="17" text-anchor="middle">Şahabettin Bilgisu Cd.</text><text x="120" y="429" transform="rotate(-2 120 429)" fill="#efe3cb" font-size="21" text-anchor="middle">D-100</text><text x="462" y="300" transform="rotate(86 462 300)" fill="#efe3cb" font-size="17" text-anchor="middle">Fethiye Cd.</text><text x="290" y="489" transform="rotate(-1 290 489)" fill="#efe3cb" font-size="17" text-anchor="middle">Salim Dervişoğlu Cd.</text><text x="290" y="585" transform="rotate(-1 290 585)" fill="#efe3cb" font-size="26" text-anchor="middle">İzmit Körfezi</text><g class="pin" transform="translate(277 300)"><path fill="#eda41c" d="M-44-62L45-66L48-20L13-17L1 5L-12-16L-47-18Z"/><text x="0" y="-27" text-anchor="middle" font-size="37" fill="#15110d">262</text></g></svg><span>Google Haritalar'da aç</span></a>
   </div>
 </section>
 <div class="planks"></div>
@@ -225,19 +236,19 @@ const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.ap
 {
   const hours=I.saat.replace(/^(\S+ \S+) /,'$1\n');
   const days=F.muzikGunleri.map((d,i)=>i?d.toLocaleLowerCase('tr'):d),live=days.slice(0,-1).join(', ')+' ve '+days.at(-1);
-  $('hadres').textContent=live;$('live').textContent=live+' canlı müzik var.';$('rez').textContent=F.rezervasyon+'.';
-  $('kural').textContent=[F.yas,F.minimumHarcama,F.odeme].join('. ')+'.';
+  $('hadres').textContent=live+', '+F.muzikSaati+' gibi';$('live').textContent=live+' canlı müzik var, genelde '+F.muzikSaati+' gibi başlıyor.';$('ozel').textContent=F.organizasyon+'.';$('rez').textContent=F.rezervasyon+'.';
+  $('kural').textContent=[F.giris,F.minimumHarcama,F.yas,F.odeme,F.sigara,F.otopark].join('. ')+'.';
   for(const i of['hsaat','saat']){$(i).textContent=hours;$(i).style.whiteSpace='pre-line'}
   $('adres').textContent=I.adres;$('tel').textContent=I.telefon;$('tel').href='tel:'+TEL;
   const q=encodeURIComponent(I.ad+' '+I.adres);
-  $('map').src='https://www.google.com/maps?q='+q+'&output=embed';
+  $('map').href='https://www.google.com/maps/search/?api=1&query='+q;
   $('yol').href='https://www.google.com/maps/dir/?api=1&destination='+q;$('wa').href='https://wa.me/'+TEL.slice(1);$('insta').href='https://instagram.com/'+I.instagram;
   for(const[i,n]of[['zil',1],['mural',2],['korfez',3]]){const m=$(i);m.onerror=()=>{(m.closest('figure')||m).hidden=true;if(n===2)m.parentNode.classList.add('bare')};m.src=BAR.photos[n]}
   const row=i=>{const n=el('span',{textContent:i.n});if(i.not)n.append(el('small',{textContent:i.not}));return el('div',{className:'row'},n,el('span',{textContent:i.p}))};
   for(const c of BAR.menu){
     $('tabs').append(el('a',{href:'#'+c.id,textContent:c.t}));
     const s=el('section',{className:'cat',id:c.id},el('h3',{textContent:c.t})),p=c.items.filter(i=>i.img),list=el('div',{className:'list'},...c.items.filter(i=>!i.img).map(row));
-    if(p.length)s.append(el('div',{className:'posters',tabIndex:0},...p.map(i=>{const f=el('div'),m=el('img',{alt:i.n,loading:'lazy',decoding:'async'});m.onerror=()=>{f.className='noimg';list.prepend(row(i))};m.src=i.img;f.append(m,row(i));return f})));
+    if(p.length)s.append(el('div',{className:'posters',tabIndex:0},...p.map(i=>{const m=el('img',{alt:'',loading:'lazy',decoding:'async'}),f=el('figure',{},m,el('figcaption',{},el('b',{textContent:i.n}),el('i',{textContent:i.p}),...(i.not?[el('span',{className:'cins',textContent:i.not})]:[]),...(i.ic||'').split(', ').filter(Boolean).map(x=>el('span',{textContent:x[0].toLocaleUpperCase('tr')+x.slice(1)}))));m.onerror=()=>{f.className='noimg';list.prepend(row(i))};m.src=i.img;return f})));
     s.append(list);$('cats').append(s);
   }
   /* tabs: a click owns the highlight until its scroll has finished, then the scroll position takes over */
@@ -367,24 +378,26 @@ const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.ap
   const all=BAR.menu.flatMap(c=>c.items.map(i=>({...i,c,k:norm(i.n)}))),line=i=>`${i.n}: ${i.p} ₺`;
   const CAT=[['kokteyl',/kokteyl|cocktail/],['bira',/\bbira|\bbeer|fici|draft/],['shot',/\bshot/],['atistirmalik',/atistir|snack|yemek|yiyecek|food|\beat\b|\bac(im|iktim)\b|cips/],['kadeh',/kadeh|\bcin\b|\bgin\b|\bvodka|\brom\b|\brum\b|\bviski|whisk|\bjack\b/]];
   const answer=raw=>{
-    const q=norm(raw),en=/\b(what|how|where|when|do|is|are|the|open|price|much|menu please|have|you|cheap|cheapest|hello|hi)\b/.test(q),T=(a,b)=>en?b:a,has=r=>r.test(q);
+    const q=norm(raw),en=/\b(what|how|where|when|do|is|are|the|open|price|much|menu please|have|you|cheap|cheapest|hello|hi|can|i|we|is|it|for|any|with|book|smoke|birthday|parking)\b/.test(q),T=(a,b)=>en?b:a,has=r=>r.test(q);
     if(has(/\b(1[0-7]) ?(yas|year)|yasim (1[0-7])\b|resit degil|\b1[0-7]\b(?! ?(kisi|people)).*(yas|girebil)|underage/))return T('18 yaş sınırı var, 18 yaşından küçükleri alamıyoruz.','We are 18+, so under 18s can\'t come in.');
     if(has(/yas sinir|kac yas|\b18\b|age limit|how old/))return T(F.yas+'.','We are 18+.');
     if(has(/\baraba|arac(im|la)|surebil|direksiyon|motorla|alkollu|\bdrive|driving|\bmy car/)&&!has(/otopark|park (yeri|et)|parking/))return T('İçeceksen arabayı bırak, taksiyle dön.','If you plan to drink, leave the car and take a taxi.');
-    if(has(/alerji|allerg|gluten|laktoz|vegan/))return T('Alerjen bilgisi bende yok. Sipariş vermeden önce mutlaka personele sor: ','I have no allergen data. Please ask the staff before ordering: ')+I.telefon;
+    if(has(/alerj|alerji|allerg|gluten|laktoz|vegan/))return T('Alerjen bilgisi bende yok. Sipariş vermeden önce mutlaka personele sor: ','I have no allergen data. Please ask the staff before ordering: ')+I.telefon;
     const DN=['pazar','pazartesi','sali','carsamba','persembe','cuma','cumartesi'],EN7=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'],LD=F.muzikGunleri.map(norm),now=DN[new Date(Date.now()).getUTCDay()];
     if(has(/muzik|sahne|grup cik|konser|program|kim cik|kim cal|canli|music|band|concert|tonight/)&&!has(/rezerv|masa/)){
       const w=q.split(' '),ask=w.map(x=>DN.includes(x)?x:DN[EN7.indexOf(x.replace(/s$/,''))]).find(Boolean)||(has(/bu ?(aksam|gece|gun)|tonight|today/)&&now),on=LD.includes(ask),list=F.muzikGunleri.map((d,i)=>i?d.toLocaleLowerCase('tr'):d),
         when=T(list.slice(0,-1).join(', ')+' ve '+list.at(-1)+' canlı müzik var.','Live music every Tuesday, Friday and Saturday.');
       const head=ask?(ask===now&&has(/bu ?|tonight|today/)?T(on?'Bu akşam canlı müzik var. ':'Bu akşam canlı müzik yok. ',on?'Yes, live music tonight. ':'No live music tonight. '):T(on?'Evet, var. ':'O gün yok. ',on?'Yes. ':'Not that day. ')):'';
-      return (has(/kacta|saat|what time|when/)?T('Başlama saatini bilmiyorum. ','I don\'t know the start time. '):'')+head+when+T(' Kimin çaldığı ve saati için: Instagram @',' For who is playing and when: Instagram @')+I.instagram;
+      return head+when+T(' Genelde '+F.muzikSaati+' gibi başlıyor. Kim çalıyor: Instagram @',' It usually starts around '+F.muzikSaati+'. Who is playing: Instagram @')+I.instagram;
     }
     if(has(/rezerv|masa ayir|yer ayir|masa var|book|reserv/))return T(F.rezervasyon+'. Buradan alamıyorum, ara ya da WhatsApp\'tan yaz: ','We recommend booking at weekends. I can\'t take bookings here, so call or WhatsApp: ')+I.telefon;
-    if(has(/giris|entry|cover/))return T('Giriş ücreti var mı bilmiyorum, arayıp sorabilirsin: ','I don\'t know about an entry fee. You can call: ')+I.telefon;
+    if(has(/giris|entry|cover/))return T(F.giris+'. '+F.minimumHarcama+'.','Entry is free, and there is no minimum spend.');
     if(has(/minimum|harcama|limit|min spend/))return T(F.minimumHarcama+'.','There is no minimum spend.');
     if(has(/kart|nakit|\bpos\b|odeme|card|cash|\bpay/))return T(F.odeme+'.','We take cash and card.');
     if(has(/indirim|bedava|ikram|discount|free/))return T('İndirim yapamam, menüdeki fiyatlar geçerli.','I can\'t give discounts. The menu prices apply.');
-    if(has(/pasta|dogum gun|sigara|smok|cake|birthday|otopark|parking|park yeri/))return T('Bunu bilmiyorum, arayıp sorabilirsin: ','I don\'t know that one. You can call: ')+I.telefon;
+    if(has(/sigara|smok|tutun/))return T(F.sigara+'.','The smoking area is the roof floor.');
+    if(has(/otopark|parking|park yer|park et/))return T(F.otopark+'.','We don\'t have parking.');
+    if(has(/pasta|dogum gun|organizasyon|kutlama|parti|ozel gece|kapat(mak|ma|abil)|cake|birthday|private|event/))return T(F.organizasyon+': ','For birthdays and private events, message us on Instagram or WhatsApp: ')+'@'+I.instagram+', '+I.telefon;
     if(has(/yemek|yiyecek|mutfak|hamburger|pizza|food|\beat\b/))return T(F.yemek+':\n','No food, just snacks:\n')+all.filter(i=>i.c.id=='atistirmalik').map(line).join('\n');
     if(!has(/acik bira/)&&has(/kac(t|d)a|\bsaat|acik|kapan|acil|\bopen|\bclose|\bhours/))return T(I.saat+' açığız. Özel günlerde teyit için: ','Open every day 15:00–01:30. To confirm on holidays: ')+I.telefon;
     if(has(/nerede|neresi|adres|konum|yol tarif|nasil gel|where|address|location/))return I.adres;
@@ -398,6 +411,7 @@ const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.ap
     if(budget){const r=pool.filter(i=>i.p<=budget).sort((a,b)=>b.p-a.p);return r.length?T(`${budget} ₺ ve altı:\n`,`${budget} ₺ or less:\n`)+r.slice(0,8).map(line).join('\n')+(r.length>8?T(`\nve ${r.length-8} seçenek daha, menüde.`,`\nand ${r.length-8} more in the menu.`):''):T(`${budget} ₺ altında bir şey yok.`,`Nothing under ${budget} ₺.`)}
     if(low||high){const r=[...pool].sort((a,b)=>high?b.p-a.p:a.p-b.p);return r.slice(0,3).map(line).join('\n')}
     const sc=all.map(i=>{const k=i.k.split(' ').filter(x=>!skip.test(x)),n=k.filter(x=>words.some(y=>near(y,x))).length,extra=i.k.split(' ').filter(x=>skip.test(x)&&w.includes(x)).length;return{i,s:n?n+extra*.4:0}}).filter(x=>x.s),best=Math.max(0,...sc.map(x=>x.s)),hit=sc.filter(x=>x.s>=best-.01).map(x=>x.i);
+    if(hit.length&&has(/icinde|icerik|malzeme|neyle|neden yap|nasil (bir|yap)|ingredient|what s in|whats in|made (of|with)/)){const h=hit.filter(i=>i.ic);if(h.length)return h.slice(0,3).map(i=>i.n+': '+i.ic).join('\n')}
     if(hit.length)return hit.slice(0,8).map(i=>line(i)+(i.not?` (${i.not})`:'')).join('\n');
     if(cat)return pool.slice(0,8).map(line).join('\n')+(pool.length>8?T(`\nve ${pool.length-8} tane daha, menüde.`,`\nand ${pool.length-8} more in the menu.`):'');
     if(has(/menu|ne var|neler var|fiyat|price/))return T('Menüde ','The menu has ')+BAR.menu.map(c=>`${c.t} (${c.items.length})`).join(', ')+T('. Hangisine bakalım?','. Which one?');
